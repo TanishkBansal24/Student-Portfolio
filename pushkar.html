@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        header{
+            height: 20%;
+            background: linear-gradient( 110deg, #234B3D, #31594B, #718B72);
+            color: #F3E9D5;
+            text-align: center;
+            font-size:3rem;
+        }
+        section{
+            height: 70%;
+            display: flex;
+             background: linear-gradient(135deg,#F3E9D5,#E8D9BE);
+
+        }
+        footer{
+            height: 15%;
+            background: linear-gradient(100deg,  #234B3D,  #31594B, #46352B);
+            color: #F3E9D5;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: space-evenly;
+        }
+        .icon{
+            height: 100%;
+            width: 25%;
+            display: flex;
+            align-items: center;
+
+        }
+        .left,.right{
+            height: 100%;
+            width: 25%;
+            background: linear-gradient(180deg,#A7B99A, #718B72, #31594B);
+        }
+        .center{
+            height: 100%;
+            width: 60%;
+            background: linear-gradient(120deg,#F3E9D5, #E8D9BE, #DCE5D5);
+            color: #46352B;
+        }
+        ul{
+            height: 50%;
+            width: 100%;
+             /* border: 1px solid black; */
+        }
+        li{
+            
+            height: 20%;
+            width: 100%;
+            background: linear-gradient(
+        110deg,
+        #943203,
+        #B94A08,
+        #F2A900
+    );
+
+    color: #FFF4DF;
+    border: 3px solid #F5C542;
+            color: whitesmoke;
+            text-align: center;
+            font-size: x-large;
+            line-height: 1.5;
+            border-radius: 20px;
+            margin-top: 10px;
+            list-style: none;
+            
+        }
+        .right{
+            text-align: center;
+        }
+        .right p ,.right h3{
+            margin: 20px 0;
+        }
+
+
+h2, h3 {
+    color: #46352B;
+}
+
+a {
+    color:white;
+    text-decoration: none;
+}
+
+
+nav a, footer {
+    color: #F3E9D5;
+}
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 992px) {
+
+    .main {
+        grid-template-columns: 25% 75%;
+    }
+
+    aside {
+        grid-column: 1 / -1;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        width: 100%;
+        padding: 15px;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product img {
+        height: 130px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    footer {
+        width: 100%;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <header><h1>Pushkar</h1></header>
+    <section>
+        <div class="left">
+            <ul>
+                <a href="home.html" target="all" ><li>Home</a></li>
+                <a href="temples.html" target="all"><li>Temples</li></a>
+                <a href="food.html" target="all"><li>Food</li></a>
+                <a href="market.html" target="all"><li>Local Market</li></a>
+                <a href="history.html" target="all"><li>History</li></a>
+            </ul>
+
+        </div>
+        <div class="center">
+            <iframe src="" frameborder="0" height="100%" width="100%" name="all"></iframe>
+        </div>
+        <div class="right">
+            <h3>How to Reach?</h3>
+            <h5>What?</h5>
+            <p>Pushkar is a city of Temples</p>
+            <h5>Where?</h5>
+            <p>Located in Ajmer Rajasthan</p>
+            <h5>How?</h5>
+            <p>You can reach by air , by rail or by car</p>
+
+        </div>
+    </section>
+    <footer>
+        <p>Pushkar Raj.2026</p>
+        <div class="icons">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </footer>
+    
+</body>
+</html>
