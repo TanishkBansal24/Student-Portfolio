@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            line-height: 1.5;
+            background-color: rgb(218, 218, 190);
+            counter-reset: hello;
+        }
+        .con{
+            height: 80%;
+            width: 25%;
+            background-color: white;
+            border-radius: 20px;
+        }
+        .image{
+            background-image: url(pasta.png);
+            background-size: cover;
+            height: 35%;
+            width: 100%;
+            border-top-right-radius: 20px;
+            border-top-left-radius: 20px;
+        }
+        .content{
+            height: 65%;
+            width: 100%;
+            /* border: 1px solid black; */
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            padding: 20px 20px;
+        }
+        ul{
+            list-style-type: none;
+            padding-left: 25px;
+        }
+        ul li{
+            padding-left: 20px;
+            border-bottom: 1px dashed rgb(190, 190, 190);
+            font-size: 17px;
+        }
+        ol{
+            padding-left: 25px;
+            font-size: 17px;
+        }
+        input:checked+span{
+            text-decoration: line-through;
+            color: grey;
+        }
+        span{
+            padding-left: 17px;
+        }
+        h3{
+            font-size: 25px;
+        }
+        p{
+            font-size: 15px;
+        }
+        h4{
+            font-size: 15px;
+        }
+        .steps {
+            list-style: none;
+            padding-top: 10px;
+            counter-reset: hello;
+        }
+        .steps li {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 12px;
+            counter-increment: hello;
+        }
+        .steps li ::before{
+            counter-increment: hello;
+            content: counter(hello);
+            background-color: orange;
+            color: white;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        input{
+            accent-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="image"></div>
+        <div class="content">
+            <h3>Vegetable Pasta</h3>
+            <p>Serve 2 · Meal</p>
+            <h4>Ingredients</h4>
+            <ul class="Ingredients">
+                <li><label><input type="checkbox"><span>2 bowl boiled pasta</span></input></label></li>
+                <li><label><input type="checkbox"><span>chopped vegetables</span></input></label></li>
+                <li><label><input type="checkbox"><span>2 tbsp olive oil</span></input></label></li>
+                <li><label><input type="checkbox"><span>salt & pepper</span></input></label></li>
+            </ul>
+            <h4>Steps</h4>
+            <div class="steps">
+            <ol>
+                <li>Boil the pasta until it's tender</li>
+                <li>Saute the chopped vegetables</li>
+                <li>Mix Pasta in veggies and prinkle salt and pepper</li>
+            </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+    
+    
