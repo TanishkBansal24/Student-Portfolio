@@ -12,7 +12,6 @@
     --display: 'Bricolage Grotesque', system-ui, sans-serif;
     --body: 'Figtree', system-ui, sans-serif;
     --ease: cubic-bezier(.2, .8, .2, 1);
-    /* the reference "wrap": content is centred and capped at 1120px */
     --side: max(24px, calc((100% - 1120px) / 2));
     --section-y: clamp(64px, 9vw, 112px);
 }
@@ -29,8 +28,6 @@ html {
 section {
     scroll-margin-top: 80px;
 }
-
-
 body {
     font-family: var(--body);
     color: var(--ink);
@@ -166,9 +163,7 @@ nav li:last-child a:hover {
     border-radius: 999px;
     font-size: .92rem;
     font-weight: 600;
-    animation: fadeUp .8s var(--ease) .1s backwards;
 }
-
 .address i {
     color: var(--cobalt);
 }
@@ -180,47 +175,40 @@ nav li:last-child a:hover {
     line-height: .92;
     letter-spacing: -.035em;
     margin: 22px 0 18px;
-    animation: fadeUp 1s var(--ease) .25s backwards;
 }
 .hero-left>h2 {
     font-family: var(--display);
     font-weight: 700;
     font-size: clamp(1.3rem, 3vw, 1.8rem);
-    color: var(--cobalt) !important;
+    color: var(--cobalt) ;
     display: inline-block;
-    animation: type 1.4s steps(30) 1s backwards;
 }
-
 .hero-left>p {
     max-width: 46ch;
     margin: 16px 0 28px;
     color: var(--muted);
     font-size: 1.1rem;
-    animation: fadeUp .8s var(--ease) 1.2s backwards;
 }
-
-.button {
+.button{
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-    animation: fadeUp .8s var(--ease) 1.35s backwards;
 }
 
 .button button {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     font: 700 1rem var(--body);
     cursor: pointer;
     padding: 14px 26px;
     border-radius: 999px;
     border: 2px solid var(--ink);
-    transition: transform .25s var(--ease), background .25s, color .25s, box-shadow .25s;
 }
 
 .button button:first-child {
-    background: var(--ink);
-    color: #fff !important;
+    background: var(--cobalt);
+    color:black;
 }
 
 .button button:first-child:hover {
@@ -229,25 +217,19 @@ nav li:last-child a:hover {
     transform: translateY(-3px);
     box-shadow: 0 12px 24px -10px rgba(30, 64, 216, .6);
 }
-
 .button button:last-child {
     background: transparent;
     color: var(--ink) ;
 }
-
 .button button:last-child:hover {
-    background: var(--marigold);
-    border-color: var(--marigold);
+    background: var(--cobalt);
     transform: translateY(-3px);
 }
-
 .icon {
     display: flex;
     gap: 10px;
     margin-top: 28px;
-    animation: fadeUp .8s var(--ease) 1.5s backwards;
 }
-
 .icon i {
     width: 46px;
     height: 46px;
@@ -259,7 +241,6 @@ nav li:last-child a:hover {
     border: 1px solid rgba(14, 27, 77, .12);
     font-size: 1.1rem;
     cursor: pointer;
-    transition: transform .3s var(--ease), background .25s, color .25s;
 }
 
 .icon i:hover {
@@ -278,7 +259,6 @@ nav li:last-child a:hover {
 .icon i.fa-envelope:hover {
     background: #FF8A8A;   
 }
-
 .hero-right {
     position: relative;
     width: 100%;
@@ -286,7 +266,6 @@ nav li:last-child a:hover {
     aspect-ratio: 4 / 5;
     margin-inline: auto;
 }
-
 .oval {
     position: absolute;
     z-index: 0;
@@ -296,7 +275,6 @@ nav li:last-child a:hover {
     opacity: .35;
     animation: spin 45s linear infinite;
 }
-
 .circle {
     position: absolute;
     z-index: 0;
@@ -306,9 +284,7 @@ nav li:last-child a:hover {
     aspect-ratio: 1;
     border-radius: 50%;
     background: var(--marigold);
-    animation: fadeUp 1s var(--ease) .6s backwards;
 }
-
 .mirror {
     position: relative;
     z-index: 1;
@@ -319,20 +295,16 @@ nav li:last-child a:hover {
     border: 8px solid var(--white);
     background: linear-gradient(160deg, var(--cobalt), var(--turquoise));
     box-shadow: 0 34px 60px -24px rgba(14, 27, 77, .5);
-    animation: archRise 1.2s var(--ease) .3s backwards;
 }
-
 .mirror>img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 1.2s var(--ease);
 }
-
 .mirror:hover>img {
     transform: scale(1.07);
 }
-
 .hero-right::before,
 .hero-right::after {
     position: absolute;
@@ -344,16 +316,13 @@ nav li:last-child a:hover {
     border-radius: 16px;
     font-weight: 700;
     box-shadow: 0 14px 30px -12px rgba(14, 27, 77, .4);
-    animation: float 5s ease-in-out infinite;
 }
-
 .hero-right::before {
     content: "HTML5";
     left: -9%;
     top: 20%;
     background: radial-gradient(circle at 20px 50%, #E8591D 0 7px, transparent 8px), var(--white);
 }
-
 .hero-right::after {
     content: "CSS3";
     right: -7%;
@@ -361,24 +330,16 @@ nav li:last-child a:hover {
     animation-delay: -2.5s;
     background: radial-gradient(circle at 20px 50%, var(--cobalt) 0 7px, transparent 8px), var(--white);
 }
-
 .marquee {
     background: var(--ink);
     color: #fff;
     overflow: hidden;
     padding: 20px 0;
 }
-
 .marquee-track {
     display: flex;
     width: max-content;
-    animation: marquee 30s linear infinite;
 }
-
-.marquee:hover .marquee-track {
-    animation-play-state: paused;
-}
-
 .marquee-group {
     display: flex;
 }
@@ -512,9 +473,7 @@ nav li:last-child a:hover {
     border-radius: 3px;
     background: linear-gradient(var(--cobalt), var(--turquoise));
     transform-origin: top;
-    animation: draw 1.6s var(--ease) both;
 }
-
 .learning li {
     position: relative;
     padding: 9px 0;
@@ -544,7 +503,6 @@ nav li:last-child a:hover {
     font-weight: 500;
 }
 
-/* ============ SKILLS ============ */
 .skills {
     position: relative;
     overflow: hidden;
@@ -796,7 +754,6 @@ a{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    animation: expand 24s ease-in-out infinite alternate;
 }
 
 .banner::after {
@@ -982,21 +939,7 @@ form textarea:user-invalid {
         transform: translateX(-50%);
     }
 }
-@supports (animation-timeline: view()) {
-    .progress-bar {
-        animation: grow linear both;
-        animation-timeline: view();
-        animation-range: entry 10% entry 100%;
-    }
-
-    .learning ul::before {
-        animation: draw linear both;
-        animation-timeline: view();
-        animation-range: entry 20% cover 60%;
-    }
-}
 @media (max-width: 860px) {
-
     .hero,
     .box,
     .contact-info {
@@ -1025,29 +968,24 @@ form textarea:user-invalid {
     header {
         padding: 8px 14px;
     }
-
     .logo h1 {
         display: none;
     }
-
-    .nav a {
+    nav a {
         padding: 8px 10px;
         font-size: .88rem;
     }
-
     .cards,
     .assignment-card {
         grid-template-columns: 1fr;
     }
 }
-
 @media (prefers-reduced-motion: reduce) {
-
     *,
     *::before,
     *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
+        animation: none ;
+        transition: none ;
+        scroll-behavior: auto ;
     }
 }
